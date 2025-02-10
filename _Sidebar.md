@@ -27,5 +27,5 @@
 
 ---
 
-## 🌈 회의록
-- 업데이트 예정
+## 🌈 데일리스크럼
+- [12월30일 데일리 스크럼](https://github.com/ICE-STUDYRES/ice-studyroom/wiki/%5B12.30%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
