@@ -53,3 +53,4 @@
 - [2월 11일 데일리 스크럼](https://github.com/ICE-STUDYRES/ice-studyroom/wiki/%5B2%EC%9B%94-11%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D)
 - [2월 12일 데일리 스크럼](https://github.com/ICE-STUDYRES/ice-studyroom/wiki/%5B2%EC%9B%94-12%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D)
 - [2월 13일 데일리 스크럼](https://github.com/ICE-STUDYRES/ice-studyroom/wiki/%5B2%EC%9B%94-13%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D)
+- [2월 14일 데일리 스크럼](https://github.com/ICE-STUDYRES/ice-studyroom/wiki/%5B2%EC%9B%94-14%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D)
