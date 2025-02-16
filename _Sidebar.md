@@ -17,7 +17,6 @@
 - 🚀 [성현] - [RTR 도입기](https://github.com/ICE-AdvICE/AdvICE_WebService/wiki/RTR-%EB%8F%84%EC%9E%85%EA%B8%B0)
 
 
----
 
 ## 🎨 FE (Frontend)
 ### 📌 FE 공통
@@ -25,7 +24,6 @@
 
 ### 👨‍💻 FE 개인 트러블슈팅
 
----
 
 ## 🌈 데일리스크럼
 ### 1주차
