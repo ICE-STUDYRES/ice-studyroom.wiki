@@ -33,6 +33,7 @@
 - [12월 31일 데일리 스크럼](https://github.com/ICE-STUDYRES/ice-studyroom/wiki/12%EC%9B%94-31%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [1월 2일 데일리 스크럼](https://github.com/ICE-STUDYRES/ice-studyroom/wiki/%5B1%EC%9B%94-2%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D)
 - [1월 3일 데일리 스크럼](https://github.com/ICE-STUDYRES/ice-studyroom/wiki/%5B1%EC%9B%94-3%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D)
+- [1월 6일](https://github.com/ICE-STUDYRES/ice-studyroom/wiki/%5B1%EC%9B%94-6%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D)
 
 ### 2주차
 
