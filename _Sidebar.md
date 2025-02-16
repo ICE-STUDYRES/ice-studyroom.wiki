@@ -47,3 +47,4 @@
 ### 6주차
 - [2월 4일 데일리 스크럼](https://github.com/ICE-STUDYRES/ice-studyroom/wiki/%5B2%EC%9B%94-4%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D)
 - [2월 5일 데일리 스크럼](https://github.com/ICE-STUDYRES/ice-studyroom/wiki/%5B2%EC%9B%94-5%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D)
+- [2월 6일 데일리 스크럼](https://github.com/ICE-STUDYRES/ice-studyroom/wiki/%5B2%EC%9B%94-6%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D)
