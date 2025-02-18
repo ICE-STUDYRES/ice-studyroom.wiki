@@ -48,7 +48,7 @@
 ### 4주차
 - [1월 20일 데일리 스크럼](https://github.com/ICE-STUDYRES/ice-studyroom/wiki/%5B1%EC%9B%94-20%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D)
 - [1월 21일 데일리 스크럼](https://github.com/ICE-STUDYRES/ice-studyroom/wiki/%5B1%EC%9B%94-21%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D)
-- [1월 22일 데일리 스크럼]()
+- [1월 22일 데일리 스크럼](https://github.com/ICE-STUDYRES/ice-studyroom/wiki/%5B1%EC%9B%94-22%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D)
 - [1월 23일 데일리 스크럼]()
 - [1월 24일 데일리 스크럼]()
 ### 5주차 
