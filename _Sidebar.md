@@ -12,6 +12,7 @@
 
 ## 🔥 BE (Backend)
 ### 📌 BE 공통
+- [공통] - [서버 자동 배포](https://github.com/ICE-STUDYRES/ice-studyroom/wiki/%EC%84%9C%EB%B2%84-%EB%B0%B0%ED%8F%AC-%EC%A0%84%EB%9E%B5)
 
 ### 👨‍💻 BE 개인 트러블슈팅
 - 🚀 [성현] - [RTR 도입기](https://github.com/ICE-AdvICE/AdvICE_WebService/wiki/RTR-%EB%8F%84%EC%9E%85%EA%B8%B0)
