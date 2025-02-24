@@ -70,6 +70,7 @@
 - [2월 18일 데일리 스크럼](https://github.com/ICE-STUDYRES/ice-studyroom/wiki/%5B2%EC%9B%94-18%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D)
 - [2월 19일 데일리 스크럼](https://github.com/ICE-STUDYRES/ice-studyroom/wiki/%5B2%EC%9B%94-19%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D)
 - [2월 20일 데일리 스크럼](https://github.com/ICE-STUDYRES/ice-studyroom/wiki/%5B2%EC%9B%94-20%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D)
+- [2월 21일 데일리 스크럼](https://github.com/ICE-STUDYRES/ice-studyroom/wiki/%5B2%EC%9B%94-21%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D)
 
 ### 9주차
 - [2월 24일 데일리 스크럼](https://github.com/ICE-STUDYRES/ice-studyroom/wiki/%5B2%EC%9B%94-24%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D)
