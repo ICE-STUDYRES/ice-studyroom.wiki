@@ -17,7 +17,7 @@
 ### 👨‍💻 BE 개인 트러블슈팅
 - 🚀 [성현] - [RTR 도입기](https://github.com/ICE-AdvICE/AdvICE_WebService/wiki/RTR-%EB%8F%84%EC%9E%85%EA%B8%B0)
 - 🚀 [성현] - [외부 침입: 레디스 오류 발생](https://github.com/ICE-STUDYRES/ice-studyroom/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%EC%99%B8%EB%B6%80%EC%97%90%EC%84%9C%EC%9D%98-redis-%EC%A0%91%EA%B7%BC%EC%9C%BC%EB%A1%9C-%EC%9D%B8%ED%95%9C-%EB%B3%B5%EC%A0%9C-%EB%85%B8%EB%93%9C%EB%A1%9C-%EB%B3%80%ED%99%98%EB%90%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)
-
+- 🚀 [성현] - [K6: 로그인이 필요한 API 부하테스트](https://github.com/ICE-STUDYRES/ice-studyroom/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8%EC%9D%B4-%ED%95%84%EC%9A%94%ED%95%9C-API-%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%84%A4%EA%B3%84)
 
 ## 🎨 FE (Frontend)
 ### 📌 FE 공통
