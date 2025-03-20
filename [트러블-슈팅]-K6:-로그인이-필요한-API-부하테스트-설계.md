@@ -236,7 +236,7 @@ with open(sql_file, "w", encoding="utf-8") as f:
 import encoding from "k6/encoding";
 import crypto from "k6/crypto";
 
-// 🔹 HMAC SHA256 서명 생성 (Spring과 동일한 Base64 디코딩)
+// HMAC SHA256 서명 생성 (Spring과 동일한 Base64 디코딩)
 const sign = (data, base64Secret) => {
     const secret = encoding.b64decode(base64Secret, "rawstd"); // Base64 디코딩
     const hasher = crypto.createHMAC("sha256", secret);
@@ -247,7 +247,7 @@ const sign = (data, base64Secret) => {
         .replace(/=/g, ""); // JWT의 URL-safe 변환
 };
 
-// 🔹 JWT 생성 (Spring 서버와 일치하도록 수정)
+// JWT 생성 (Spring 서버와 일치하도록 수정)
 export const encodeJWT = (username, role, base64Secret) => {
     const headerData = { "alg": "HS256" }; // typ 제거 (Spring과 동일)
     const exp = Math.floor(Date.now() / 1000) + (2 * 60 * 60); // 2시간 후 만료
@@ -258,7 +258,7 @@ export const encodeJWT = (username, role, base64Secret) => {
         "exp": exp
     };
 
-    // 🔹 Base64 URL-safe 인코딩
+    // Base64 URL-safe 인코딩
     const header = encoding.b64encode(JSON.stringify(headerData), "rawurl");
     const payload = encoding.b64encode(JSON.stringify(payloadData), "rawurl");
     const signature = sign(`${header}.${payload}`, base64Secret);
