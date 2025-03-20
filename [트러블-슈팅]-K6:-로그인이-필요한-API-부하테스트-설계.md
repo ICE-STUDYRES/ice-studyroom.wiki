@@ -277,7 +277,7 @@ import { SharedArray } from 'k6/data';
 import { Trend, Counter } from 'k6/metrics';
 
 // Base64 인코딩된 시크릿 키
-const JWT_SECRET = "c2VjcmV0LWtleS1mb3ItaWNlLXN0dWR5cm9vbS1hcHBsaWNhdGlvbi1zZWNyZXQta2V5LWZvci1pY2Utc3R1ZHlyb29tLWFwcGxpY2F0aW9u";
+const JWT_SECRET = "JWT 비밀키";
 
 // 유저 정보 로딩
 const users = new SharedArray('users', function () {
